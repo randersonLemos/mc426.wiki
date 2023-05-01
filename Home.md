@@ -1,5 +1,5 @@
 # Bem vindo à wiki do projeto Recebimento de Alertas!
 Esse projeto tem como proposta criar um sistema tanto de envio (por parte de entes governamentais) como de recebimento de alertas de utilidade pública, como por exemplo: alerta de chuva forte, alertas de vacinação para pessoas em determinado grupo de idade.
 ## Sumário
-1. Como acessar o sistema de recebimento de alerta?
+1. Como acessar o sistema de recebimento e envio de alertas?
 2. Como rodar o sistema de recebimento de alerta localmente?

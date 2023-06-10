@@ -1,4 +1,4 @@
-# Descrição da arquitetura
+## Arquitetura
 Diagrama C4 em nível de componentes:
 ![image](https://github.com/randersonLemos/mc426/assets/54808604/ff888503-30c5-4f8b-953b-bb289c4799c3)
 
@@ -8,7 +8,7 @@ Um deles é o de Invocação Implícita (Publish/Subscribe) por conta da princip
 
 Além disso, também foi identificada a similaridade com o estilo Model-View-Controller (MVC), ao considerar os componentes feitos em React como a apresentação (View) e o processamento interno da aplicação como o modelo de dados e serviços (Model). Considera-se que, a partir de mais desenvolvimento, seja possível tornar mais evidente a existência de um Controller (Controlador) no código.
 
-# Componentes do projeto: descrição e responsabilidades
+## Componentes do projeto: descrição e responsabilidades
 Considerando a descrição de componentes C4 - Nível3, o projeto Envio de Mensagem de Alerta conta com 6 componentes, sendo eles Phone Message Sending, Phone Message Sending System, Sign In Controller, Recipients Summary Controller, Subscription Controller, and Firebase. Suas responsabilidades e descrições estão apresentadas a seguir:
 
 * O componente **Phone Message Sending** é responsável por receber a mensagem de alerta com o telefone do destinatário e enviar esse conteúdo por meio de API para o componente **Phone Message Sending System**. Esse componene usa principalmente React and MUI; 

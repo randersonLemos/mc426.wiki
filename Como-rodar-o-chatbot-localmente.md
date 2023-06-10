@@ -1,4 +1,3 @@
-# Chatbot
 Projeto dedicado ao envio de mensagens para números de WhatsApp do Sistema de Alertas. Nesse projeto utilizamos a API [Venom](https://github.com/orkestral/venom.git) e se dedica a externalizar as APIs responsáveis pelo envio messagens para números de Whatsapp.
 
 O projeto está dockerizado e para rodá-lo basta disparar o comando:

@@ -4,6 +4,4 @@ Esse projeto tem como proposta criar um sistema tanto de envio (por parte de ent
 1. [Como acessar o sistema de recebimento e envio de alertas?](https://github.com/randersonLemos/mc426/wiki/Acessando-o-sistema)
 2. [Como rodar o sistema de recebimento e envio de alertas localmente?](https://github.com/randersonLemos/mc426/wiki/Rodando-o-sistema-locamente)
 3. [Como rodar o chatbot localmente?](https://github.com/randersonLemos/mc426/wiki/Como-rodar-o-chatbot-localmente)
-
-### Páginas futuras da wiki
-1. Como enviar um alerta seletivo?
+4. [Descrição de componentes e arquitetura](https://github.com/randersonLemos/mc426/wiki/Descri%C3%A7%C3%A3o-de-componentes-e-arquitetura)
